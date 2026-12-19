@@ -2,6 +2,8 @@
 
 [![Verrow (ruralgraph) MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.github.BradenTabor/verrow/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.BradenTabor/verrow)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bradentabor-verrow-mcp-6de9fa99/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bradentabor-verrow-mcp-6de9fa99)
+
 ![Verrow logo](logo.png)
 
 
